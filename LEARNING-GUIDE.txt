@@ -1,0 +1,38 @@
+دليل فهم مشروع Paradise Nursery
+
+1. ابدئي من src/main.jsx: يضع Provider حول App حتى تصل الصفحات إلى Redux store.
+2. src/App.jsx يحتفظ بالصفحة الحالية في useState: home أو products أو cart.
+3. زر Get Started يغيّر الصفحة إلى products. لا يعيد تحميل المتصفح.
+4. src/data/plants.js يحتوي بيانات النباتات. كل نبات له id ثابت وprice رقمي.
+5. ProductList يعرض الفئات باستخدام map، ثم يعرض النباتات داخل كل فئة.
+6. Add to Cart يرسل dispatch(addItem(plant)). الزر يتعطل إذا كان النبات في السلة.
+7. CartSlice يحتوي reducers التي تغيّر السلة. Redux Toolkit يستخدم Immer داخليًا.
+8. CartItem يقرأ السلة باستخدام useSelector ويرسل تحديث الكمية باستخدام dispatch.
+9. عدد النباتات هو مجموع quantity، وليس عدد الأنواع المختلفة.
+10. subtotal = price * quantity. totalCost يجمع subtotals مع حساب النقود بالسنت.
+11. Decrease يتعطل عند 1. Delete يزيل النبات كاملًا ويعيد تفعيل Add to Cart له.
+12. Continue Shopping يعيدك إلى قائمة المنتجات مع الاحتفاظ بالسلة.
+13. Checkout يعرض Coming soon فقط، ولا ينفذ شراء حقيقيًا.
+
+تمارين للتأكد من فهمك:
+- أضيفي نباتًا جديدًا إلى الفئة الثالثة مع id جديد.
+- اشرحي لماذا يتم اشتقاق الإجمالي من السلة بدل حفظه في state منفصل.
+- أضيفي نباتين، زيدي كمية الأول، ثم احذفي الثاني وتحققي من الحساب يدويًا.
+- اشرحي كيف يعرف ProductList أن الزر يجب أن يكون disabled.
+
+GitHub:
+راجعي الملفات محليًا أولًا. لإنشاء repository خاص بهذا المشروع افتحي Terminal
+داخل هذا المجلد، ثم نفذي الأوامر التالية إذا لم يكن المجلد ضمن repository موجود:
+
+git init -b main
+git add .
+git commit -m "Build Paradise Nursery shopping application"
+
+أنشئي public repository فارغًا في GitHub، ثم استخدمي الرابط الحقيقي مكان:
+YOUR_REPOSITORY_URL
+
+git remote add origin YOUR_REPOSITORY_URL
+git push -u origin main
+
+لا تدخلي كلمة مرور أو token في المحادثة. أكملي المصادقة عبر GitHub عند طلبها.
+لم يتم النشر إلى GitHub أو التسليم إلى Coursera تلقائيًا.
