@@ -35,4 +35,6 @@ git remote add origin YOUR_REPOSITORY_URL
 git push -u origin main
 
 لا تدخلي كلمة مرور أو token في المحادثة. أكملي المصادقة عبر GitHub عند طلبها.
-لم يتم النشر إلى GitHub أو التسليم إلى Coursera تلقائيًا.
+تم النشر إلى https://github.com/lrenaad/paradise-nursery بعد موافقة المتعلمة.
+روابط الملفات الفعلية موجودة في submission-files.txt.
+لم يتم تسليم هذا المشروع إلى Coursera أو Skills Network ضمن خطوة النشر.

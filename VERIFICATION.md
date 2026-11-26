@@ -16,14 +16,16 @@ Verified in the local Windows environment on 2026-11-27 (Asia/Riyadh).
 - Increasing Monstera to quantity 2 changes the header count to 3, its subtotal
   to `$56.00`, and the order total to `$74.00`.
 - Checkout displays its coming-soon message without processing an order.
+- Public repository published with the owner's explicit approval:
+  https://github.com/lrenaad/paradise-nursery
+- Seven requested public file URLs returned HTTP 200, and their GitHub API blob
+  hashes matched the corresponding local committed files. See `submission-files.txt`.
 
 ## Pending
 
 - Verification inside the actual IBM Skills Network Labs runtime.
 - Comparison against the complete course rubric; the seven live URL prompts
   have been inspected, but the full lab rubric has not been independently checked.
-- Public GitHub publication after the owner's approval.
-- Verification of the seven real GitHub file URLs after publication.
 - Assessment submission and any actual grade from Skills Network / Coursera.
 
 The local check does not establish a course grade or completion of the certificate.

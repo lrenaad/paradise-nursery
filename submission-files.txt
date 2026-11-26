@@ -1,17 +1,25 @@
 Paradise Nursery Shopping Application
 Submission page: https://mark.skills.network/learner/2557/questions?lang=en
 
-Publication status: PENDING OWNER APPROVAL
-No public repository or submission file URLs have been created or verified yet.
+Publication status: PUBLIC AND VERIFIED
+Repository: https://github.com/lrenaad/paradise-nursery
+The following public file URLs returned HTTP 200 and matched the local Git blobs.
 
 Question 1 (2 points): README.md
+https://github.com/lrenaad/paradise-nursery/blob/main/README.md
 Question 2 (1 point): src/AboutUs.jsx
+https://github.com/lrenaad/paradise-nursery/blob/main/src/AboutUs.jsx
 Question 3 (1 point): src/App.css
+https://github.com/lrenaad/paradise-nursery/blob/main/src/App.css
 Question 4 (3 points): src/App.jsx
+https://github.com/lrenaad/paradise-nursery/blob/main/src/App.jsx
 Question 5 (4 points): src/CartSlice.jsx
+https://github.com/lrenaad/paradise-nursery/blob/main/src/CartSlice.jsx
 Question 6 (16 points): src/ProductList.jsx
+https://github.com/lrenaad/paradise-nursery/blob/main/src/ProductList.jsx
 Question 7 (23 points): src/CartItem.jsx
+https://github.com/lrenaad/paradise-nursery/blob/main/src/CartItem.jsx
 
-After publication, open each actual file on GitHub and verify its public URL.
 Use file URLs containing /blob/main/, not a repository homepage or a localhost URL.
 The inspected form requests URLs. It does not request screenshots.
+Assessment submission and grade: NOT VERIFIED / NOT SUBMITTED BY THIS PUBLICATION STEP.

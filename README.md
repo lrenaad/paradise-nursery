@@ -83,9 +83,9 @@ The inspected Skills Network form requests seven public GitHub **file** URLs:
 6. `src/ProductList.jsx`
 7. `src/CartItem.jsx`
 
-After reviewing the work and publishing your own repository, open each file on
-GitHub and copy the URL containing `/blob/main/`. No repository or submission
-links have been invented. The inspected form asks for URLs, not screenshots.
+The project is published at [lrenaad/paradise-nursery](https://github.com/lrenaad/paradise-nursery)
+with the owner's approval. `submission-files.txt` lists the seven verified public
+file URLs containing `/blob/main/`. The inspected form asks for URLs, not screenshots.
 Check the complete official lab rubric before submission; only the seven visible
 submission prompts were inspected. Review the source and applicable assessment
 rules before representing the work as your own.
